@@ -1,0 +1,12 @@
+# Ignore folders
+downloads/
+__pycache__/
+
+# Ignore session and credentials
+session_name.session
+downloaded_ids.txt
+config.py
+
+# Optional: Ignore system files
+*.log
+*.DS_Store
